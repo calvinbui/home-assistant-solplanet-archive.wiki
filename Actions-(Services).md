@@ -1,13 +1,11 @@
-# Actions / Service
-
 The integration exposes a number of actions (Developer Tools → Actions).
 
-## Battery schedule
+# Battery schedule
 
 - `solplanet.set_schedule_slots`: Add one schedule slot for a battery on a given day.
 - `solplanet.clear_schedule`: Clear a day’s schedule (or all days).
 
-## Meter power limit control (V2)
+# Meter power limit control (V2)
 
 These services configure the inverter’s meter-based export control.
 
@@ -26,7 +24,8 @@ These services configure the inverter’s meter-based export control.
 - `solplanet.disable_meter_power_limit`
   - Disables power limit control.
 
-## Modbus (advanced)
+# Modbus (advanced)
+
 - `solplanet.modbus_write_single_holding_register`
   - Writes a single Modbus holding register using the dongle’s Modbus RTU-over-HTTP bridge.
   - Intended for advanced users.
