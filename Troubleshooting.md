@@ -1,0 +1,2 @@
+- Home Assistant caches `services.yaml` descriptions. If you update this integration, a **full Home Assistant restart** may be required for the Actions UI to show the latest fields.
+- Some devices are slow to respond. This integration prefers returning service success quickly and schedules a background refresh rather than blocking the UI.
