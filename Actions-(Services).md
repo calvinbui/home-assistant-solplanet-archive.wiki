@@ -1,6 +1,6 @@
-# Services / Actions
+# Actions / Service
 
-The integration exposes a number of services (Developer Tools → Actions).
+The integration exposes a number of actions (Developer Tools → Actions).
 
 ## Battery schedule
 
